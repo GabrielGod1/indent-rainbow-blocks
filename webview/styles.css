@@ -9,9 +9,9 @@ body {
   border: 4px solid #007ACC;
   border-radius: 10px;
 
-  user-select: none;
-  -moz-user-select: none;
-  -webkit-user-select: none;
+  user-select: text;
+  -moz-user-select: text;
+  -webkit-user-select: text;
 }
 
 body.vscode-light {
